@@ -1,0 +1,431 @@
+
+
+
+a {
+  color: #0077b6;
+  text-decoration: none;
+  margin: 0 10px;
+  font-weight: bold;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+/* Жалпы бет стилі */
+
+iframe {
+  margin-top: 10px;
+  display: flex;
+}
+/* Егер Tailwind жоқ болса, осы CSS кодын қосуға болады */
+body {
+  font-family: 'Segoe UI', sans-serif;
+  background-color: #003366;
+  margin: 0;
+  padding: 0;
+  color: #1f2937;
+  margin: 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+
+}
+
+h1 {
+  font-size: 2.25rem;
+  font-weight: bold;
+  text-shadow: 0 2px 4px rgba(0, 0, 0, 0.5);
+}
+
+image {
+  max-width: 100%;
+  border-radius: 8px;
+  object-fit: cover;
+}
+
+a {
+  text-decoration: none;
+  color: #3b82f6;
+}
+
+a:hover {
+  color: #2563eb;
+}
+
+
+/* ==== Негізгі контейнер және құрылым ==== */
+.city-container {
+  max-width: 800px;
+  margin: 40px auto;
+  padding: 24px;
+  background-color: #ffffff;
+  border-radius: 16px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.1);
+  font-family: 'Segoe UI', sans-serif;
+}
+
+/* ==== Қала атауы ==== */
+.city-title {
+  font-size: 2.5rem;
+  margin-bottom: 20px;
+  color: #222;
+  text-align: center;
+}
+
+/* ==== Сурет ==== */
+.city-image {
+  width: 100%;
+  height: auto;
+  max-height: 400px;
+  object-fit: cover;
+  border-radius: 12px;
+  margin-bottom: 24px;
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.1);
+}
+
+/* ==== Сипаттама мәтіні ==== */
+.city-description {
+  white-space: pre-wrap;
+  font-size: 1.1rem;
+  line-height: 1.7;
+  color: #333;
+  background-color: #f9f9f9;
+  padding: 20px;
+  border-left: 6px solid #0077cc;
+  border-radius: 8px;
+  box-shadow: inset 0 0 10px rgba(0, 0, 0, 0.03);
+}
+
+/* ==== Артқа сілтеме ==== */
+.back-link {
+  display: inline-block;
+  margin-bottom: 16px;
+  color: #0077cc;
+  font-weight: 500;
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+
+.back-link:hover {
+  color: #004a99;
+  text-decoration: underline;
+}
+
+/* ==== Анимация (қаласаң қосуға болады) ==== */
+@keyframes fade-in {
+  0% {
+    opacity: 0;
+    transform: scale(0.98);
+  }
+  100% {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+/* Негізгі контейнер */
+.div {
+  background: linear-gradient(135deg, #e0f0ff, #f5faff);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 40px 20px;
+  font-family: 'Segoe UI', sans-serif;
+  text-align: center;
+}
+
+/* Тақырып */
+.div h1 {
+  font-size: 2.5rem;
+  color: #003366;
+  margin-bottom: 40px;
+}
+
+.div4{
+  display: flex;
+  justify-content: space-between;
+  background-color: #003366;
+ 
+}
+body {
+  background-color: #003366;
+}
+.btn {
+  border: solid white 3px;
+  width: 150px;
+  justify-content: center;
+  display: flex;
+  background-color: #f5faff;
+  border-radius: 100px;
+  margin-top: 15px;
+
+}
+.btn:hover {
+  color: gray;
+}
+.logo{
+  color: #f9f9f9;
+  font-size: 2.25rem;
+  font-weight: bold;
+  text-shadow: 0 2px 4px rgba(0, 0, 0, 0.5);
+  margin-left: 10px;
+}
+.link {
+  color: #f9f9f9;
+  display: flex;
+  justify-content: space-between;
+  margin-top: 25px;
+}
+.footer {
+  margin-top: 40px;
+  padding: 20px;
+  background: #222;
+  color: #fff;
+  text-align: center;
+}
+
+/* Жалпы фон мен қаріп */
+body {
+  font-family: 'Segoe UI', sans-serif;
+  background: linear-gradient(135deg, #e0f0ff, #f5faff);
+  margin: 0;
+  padding: 0;
+  width: 1000 ;
+}
+
+/* Жоғарғы меню */
+.link {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 30px;
+  background: #0077b6; 
+  color: white;
+}
+
+.logo {
+  font-size: 24px;
+  font-weight: bold;
+}
+
+/* Негізгі блок */
+.div10 {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 40px 60px;
+  gap: 40px;
+}
+
+/* Сол жақтағы мәтін */
+.left-content {
+  flex: 1;
+}
+
+.left-content h1 {
+  font-size: 28px;
+  margin-bottom: 20px;
+  color: #023e8a;
+}
+
+.left-content ul {
+  list-style: none;
+  padding: 0;
+}
+
+.left-content li {
+  margin-bottom: 15px;
+  font-size: 18px;
+}
+
+.left-content a {
+  text-decoration: none;
+  color: #0077b6;
+  font-weight: 500;
+  transition: color 0.3s ease;
+}
+
+.left-content a:hover {
+  color: #03045e;
+}
+
+/* Оң жақтағы сурет */
+.right-content img {
+  width: 420px;
+  height: auto;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+}
+
+/* Футер */
+.footer {
+  text-align: center;
+  padding: 20px;
+  background:black;
+  margin-top: 40px;
+  border-top: 2px solid #ccc;
+}
+
+.footer-logo {
+  margin-top: 10px;
+  height: 50px;
+}
+.Footer-logo2 {
+  margin-top: 10px;
+  height: 50px;
+}
+.div4 {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+  padding: 30px;
+  background: linear-gradient(135deg, #d0f0ff, #a8d8ff);
+  border-radius: 16px;
+  box-shadow: 0px 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+.div4 iframe {
+  border: none;
+  border-radius: 12px;
+  box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.2);
+  transition: transform 0.3s ease;
+}
+
+.div4 iframe:hover {
+  transform: scale(1.05);
+}
+
+.btn {
+  margin: 30px auto;
+  width: fit-content;
+  padding: 12px 24px;
+  background: linear-gradient(90deg, #5aa9e6, #3d8bfd);
+  color: white;
+  font-size: 18px;
+  font-weight: bold;
+  border-radius: 30px;
+  cursor: pointer;
+  transition: background 0.3s ease, transform 0.2s ease;
+  text-align: center;
+  box-shadow: 0px 4px 8px rgba(61, 139, 253, 0.4);
+}
+
+.btn:hover {
+  background: linear-gradient(90deg, #3d8bfd, #1768ac);
+  transform: translateY(-3px);
+}
+.video-container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  justify-content: center;
+  margin-top: 20px;
+}
+
+.video-container iframe {
+  border-radius: 12px;
+  box-shadow: 0px 4px 12px rgba(0, 0, 0, 0.2);
+}
+.city-container {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+.city-title {
+  font-size: 32px;
+  margin-bottom: 10px;
+}
+
+.city-image {
+  width: 100%;
+  border-radius: 12px;
+  margin-bottom: 20px;
+}
+
+.city-description {
+  white-space: pre-wrap;
+  line-height: 1.6;
+  margin-bottom: 20px;
+}
+
+.video-container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  justify-content: center;
+}
+
+.video-container iframe {
+  max-width: 100%;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+}
+.form-container {
+  max-width: 400px;
+  margin: 50px auto;
+  padding: 20px;
+  background: #f8faff;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  text-align: center;
+}
+
+.form-container h2 {
+  margin-bottom: 20px;
+  color: #2c3e50;
+}
+
+.form-container input {
+  width: 90%;
+  padding: 10px;
+  margin: 10px 0;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+}
+
+.form-container button {
+  width: 95%;
+  padding: 12px;
+  background: #2c3e50;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.form-container button:hover {
+  background: #1a252f;
+}
+.dashboard-container {
+  text-align: center;
+  padding: 40px;
+}
+
+.dashboard-container h1 {
+  font-size: 28px;
+  margin-bottom: 20px;
+}
+
+.dashboard-container .btn {
+  background: #3498db;
+  color: white;
+  padding: 12px 24px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.dashboard-container .btn:hover {
+  background: #217dbb;
+}
+.qala-map iframe {
+  border: none;
+  border-radius: 12px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.3);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.qala-map iframe:hover {
+  transform: scale(1.02);
+  box-shadow: 0 6px 25px rgba(0, 0, 0, 0.4);
+}

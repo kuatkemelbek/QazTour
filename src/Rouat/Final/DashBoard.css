@@ -1,0 +1,64 @@
+.dashboard {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(135deg, #74ebd5, #9face6);
+  font-family: 'Segoe UI', sans-serif;
+}
+
+.dashboard-container {
+  background: #fff;
+  padding: 40px;
+  border-radius: 20px;
+  text-align: center;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+  max-width: 400px;
+  width: 100%;
+}
+
+.dashboard-title {
+  font-size: 2.2rem;
+  color: #2a3266;
+  margin-bottom: 10px;
+}
+
+.dashboard-subtitle {
+  font-size: 1rem;
+  color: #555;
+  margin-bottom: 25px;
+}
+
+.button-group {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+
+.btn {
+  display: inline-block;
+  padding: 12px 30px;
+  font-size: 1rem;
+  border-radius: 30px;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.login-btn {
+  background: #2a3266;
+  color: white;
+}
+
+.login-btn:hover {
+  background: #1d224d;
+}
+
+.register-btn {
+  background: #74ebd5;
+  color: #2a3266;
+  font-weight: bold;
+}
+
+.register-btn:hover {
+  background: #5fd1c0;
+}

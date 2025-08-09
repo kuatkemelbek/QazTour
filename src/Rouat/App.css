@@ -1,0 +1,48 @@
+/* App.css */
+body {
+  background: linear-gradient(to bottom, #f3f4f6, #e5e7eb);
+  margin: 0;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+.container {
+  max-width: 700px;
+  margin: 40px auto;
+  padding: 40px;
+  background-color: white;
+  border-radius: 16px;
+  border: 2px solid #93c5fd; /* көк */
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+  text-align: center;
+}
+
+.card {
+  margin: 30px auto;
+  padding: 30px;
+  background-color: #fdfdfd;
+  border: 2px solid #86efac; /* жасыл */
+  border-radius: 12px;
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.05);
+}
+
+select {
+  margin-top: 15px;
+  padding: 10px 14px;
+  border-radius: 8px;
+  font-size: 16px;
+  border: 1px solid #ccc;
+  outline: none;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+select:hover {
+  border-color: #60a5fa; /* hover көк */
+}
+
+footer {
+  margin-top: 40px;
+  font-size: 12px;
+  color: #999;
+  font-style: italic;
+}
